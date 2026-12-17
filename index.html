@@ -3,283 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>تصميم مواقع احترافية وهندسة SEO للتصدر رقم #1 في الخليج | فحص مجاني لموقعك</title>
-  <meta name="description" content="نبني مواقع إلكترونية فائقة السرعة خالية من الأخطاء البرمجية ومهيأة للتصدر رقم #1 في جوجل السعودية والخليج بدون إعلانات — مع عرض الاستضافة والدومين أول سنة بـ 100 دولار فقط." />
+  <title>مدار الرقمية | هندسة مواقع فائقة السرعة وتصدّر جوجل #1 في السعودية والخليج</title>
+  <meta name="description" content="نبني مواقع إلكترونية فاخرة خالية من الأخطاء البرمجية ومهيأة للتصدر رقم #1 في جوجل السعودية والخليج بدون إعلانات — مع عرض الاستضافة والدومين أول سنة بـ 100 دولار فقط." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #070d1f;
-      --bg-card: rgba(16, 27, 56, 0.78);
-      --border: rgba(148, 163, 184, 0.16);
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #10b981;
-      --accent-2: #38bdf8;
-      --gold: #f59e0b;
-      --crimson: #e11d48;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Cairo', system-ui, sans-serif;
-      background: radial-gradient(circle at 80% 10%, rgba(56,189,248,0.14), transparent 40%),
-                  radial-gradient(circle at 15% 25%, rgba(16,185,129,0.13), transparent 42%),
-                  radial-gradient(circle at 50% 90%, rgba(225,29,72,0.1), transparent 45%),
-                  var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-      overflow-x: hidden;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
-    header {
-      position: sticky; top: 0; z-index: 40;
-      backdrop-filter: blur(14px);
-      background: rgba(7, 13, 31, 0.82);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 1.15rem; }
-    .brand-dot {
-      width: 36px; height: 36px; border-radius: 10px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: grid; place-items: center; font-weight: 900; color: #04101f;
-    }
-    .nav-links { display: flex; gap: 20px; font-size: 0.94rem; color: var(--muted); }
-    .nav-links a:hover { color: #fff; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 24px; border-radius: 12px; font-weight: 800; font-size: 0.98rem;
-      border: none; cursor: pointer; transition: transform .18s ease, box-shadow .18s ease;
-      font-family: inherit;
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), #059669);
-      color: #031510; box-shadow: 0 10px 28px rgba(16,185,129,0.28);
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(16,185,129,0.4); }
-    .btn-outline {
-      background: rgba(255,255,255,0.05); color: #fff; border: 1px solid var(--border);
-    }
-    .btn-outline:hover { background: rgba(255,255,255,0.1); }
-    .hero { padding: 72px 0 48px; text-align: center; }
-    .badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 7px 16px; border-radius: 999px;
-      background: rgba(16,185,129,0.14); border: 1px solid rgba(16,185,129,0.38);
-      color: #6ee7b7; font-size: 0.88rem; font-weight: 700; margin-bottom: 22px;
-    }
-    h1 {
-      font-size: clamp(2rem, 4.4vw, 3.35rem); font-weight: 900; line-height: 1.28;
-      margin-bottom: 20px; letter-spacing: -0.01em;
-    }
-    .gradient-text {
-      background: linear-gradient(90deg, #34d399, #38bdf8, #fbbf24);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .hero-sub {
-      max-width: 760px; margin: 0 auto 30px; font-size: 1.12rem; color: #cbd5e1;
-    }
-    .hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 44px; }
-    .proof-strip {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px; margin-top: 12px;
-    }
-    .stat-card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 18px; padding: 22px; text-align: center;
-      backdrop-filter: blur(10px);
-    }
-    .stat-num { font-size: 2rem; font-weight: 900; color: #34d399; line-height: 1.2; }
-    .stat-label { color: var(--muted); font-size: 0.92rem; margin-top: 6px; }
-    section { padding: 56px 0; }
-    .section-title { font-size: clamp(1.55rem, 3vw, 2.2rem); font-weight: 900; margin-bottom: 10px; text-align: center; }
-    .section-sub { text-align: center; color: var(--muted); max-width: 680px; margin: 0 auto 34px; }
-    .case-box {
-      background: linear-gradient(135deg, rgba(16,185,129,0.12), rgba(15,23,42,0.92));
-      border: 1px solid rgba(52,211,153,0.35); border-radius: 24px;
-      padding: 34px; display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; align-items: center;
-    }
-    .case-tag {
-      display: inline-block; padding: 5px 13px; border-radius: 8px;
-      background: rgba(245,158,11,0.18); color: #fcd34d; font-weight: 800; font-size: 0.85rem; margin-bottom: 12px;
-    }
-    .case-points { list-style: none; display: grid; gap: 10px; margin: 18px 0 22px; }
-    .case-points li { display: flex; gap: 10px; align-items: flex-start; color: #e2e8f0; }
-    .check { color: #34d399; font-weight: 900; }
-    .case-visual {
-      background: rgba(7, 13, 31, 0.78); border: 1px solid var(--border);
-      border-radius: 18px; padding: 24px;
-    }
-    .rank-pill {
-      display: flex; align-items: center; justify-content: space-between;
-      background: rgba(16,185,129,0.16); border: 1px solid rgba(16,185,129,0.4);
-      padding: 12px 16px; border-radius: 12px; margin-bottom: 14px; font-weight: 800;
-    }
-    .tool-card {
-      background: var(--bg-card); border: 1px solid rgba(56,189,248,0.3);
-      border-radius: 24px; padding: 34px; max-width: 860px; margin: 0 auto;
-    }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 18px; }
-    .field { display: flex; flex-direction: column; gap: 6px; }
-    .field.full { grid-column: 1 / -1; }
-    label { font-size: 0.88rem; color: #cbd5e1; font-weight: 700; }
-    input, select, textarea {
-      width: 100%; padding: 13px 15px; border-radius: 12px;
-      background: rgba(7, 13, 31, 0.88); border: 1px solid var(--border);
-      color: #fff; font-family: inherit; font-size: 0.96rem;
-    }
-    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-2); }
-    .audit-result {
-      display: none; margin-top: 24px; padding: 22px; border-radius: 16px;
-      background: rgba(7, 13, 31, 0.9); border: 1px solid rgba(52,211,153,0.35);
-    }
-    .gauges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
-    .gauge {
-      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
-      border-radius: 14px; padding: 16px; text-align: center;
-    }
-    .gauge-val { font-size: 1.9rem; font-weight: 900; }
-    .offer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
-    .card {
-      background: var(--bg-card); border: 1px solid var(--border);
-      border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 12px;
-    }
-    .card.featured {
-      border-color: rgba(16,185,129,0.55);
-      box-shadow: 0 0 36px rgba(16,185,129,0.14);
-    }
-    .price-tag { font-size: 1.55rem; font-weight: 900; color: #fbbf24; }
-    .hook-banner {
-      background: linear-gradient(90deg, rgba(225,29,72,0.2), rgba(245,158,11,0.18));
-      border: 1px solid rgba(245,158,11,0.45); border-radius: 18px;
-      padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center;
-      justify-content: space-between; gap: 16px; margin-top: 26px;
-    }
-    footer {
-      border-top: 1px solid var(--border); padding: 30px 0; text-align: center;
-      color: var(--muted); font-size: 0.9rem; margin-top: 30px;
-    }
-    .toast {
-      display: none; margin-top: 14px; padding: 14px 18px; border-radius: 12px;
-      background: rgba(16,185,129,0.18); border: 1px solid rgba(16,185,129,0.45);
-      color: #a7f3d0; font-weight: 700;
-    }
-    @media (max-width: 820px) {
-      .case-box, .form-grid, .gauges { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/madar.css" />
 </head>
-<body>
-  <header>
-    <div class="container nav">
-      <div class="brand">
-        <div class="brand-dot">W</div>
-        <span>مدار الرقمية | Madar Digital — مواقع وSEO للخليج ومصر</span>
+<body>  <header class="site-header">
+    <div class="container nav-row">
+      <a href="/" class="brand-logo">
+        <span class="brand-mark">م</span>
+        <span>مدار الرقمية<small class="brand-sub">MADAR DIGITAL • WEB &amp; SEO</small></span>
+      </a>
+
+      <ul class="nav-menu">
+        <li class="nav-item"><a class="nav-link active" href="/">الرئيسية</a></li>
+        <li class="nav-item">
+          <a class="nav-link " href="/services.html">خدماتنا ▾</a>
+          <div class="dropdown">
+            <a class="drop-link" href="/services.html"><strong>🌐 تطوير المواقع وهندسة SEO #1</strong><span>مواقع سريعة خالية من الأخطاء البرمجية</span></a>
+            <a class="drop-link" href="/business-email-pro.html"><strong>📧 البريد الرسمي (Business Email)</strong><span>بدل @gmail.com لتوثيق ميتا واعتماد</span></a>
+            <a class="drop-link" href="/google-maps-local-seo.html"><strong>📍 توثيق وتهيئة Google Maps</strong><span>تصدّر أول 3 نتائج في خرائط مدينتك</span></a>
+            <a class="drop-link" href="/fast-stores-landing-pages.html"><strong>🛒 متاجر سلة/زد/EasyOrders</strong><span>متاجر سريعة وصفحات هبوط عالية التحويل</span></a>
+            <a class="drop-link" href="/website-speed-ssl-rescue.html"><strong>🔒 إنقاذ السرعة وSSL خلال 48 ساعة</strong><span>إصلاح المواقع البطيئة والغير آمنة</span></a>
+            <a class="drop-link" href="/gcc-agency-whitelabel.html"><strong>🤝 شراكة الوكالات (White-Label)</strong><span>تنفيذ تقني بأسعار الجملة لوكالات الخليج</span></a>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="/portfolio.html">سابقة الأعمال</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="/#seo-tool">الأدوات المجانية ▾</a>
+          <div class="dropdown">
+            <a class="drop-link" href="/#seo-tool"><strong>⚡ فاحص سرعة وSEO موقعك</strong><span>تحليل فوري عبر محرك Google PageSpeed</span></a>
+            <a class="drop-link" href="/roi-calculator.html"><strong>📊 حاسبة خسارة الإعلانات (ROI)</strong><span>احسب كم ريال توفره بتصدر جوجل مجاناً</span></a>
+            <a class="drop-link" href="/riyadh-seo-benchmark-2026.html"><strong>📈 تقرير قياس السعودية 2026</strong><span>بيانات حية لأداء مواقع السوق السعودي</span></a>
+            <a class="drop-link" href="/templates/"><strong>💎 متجر القوالب الجاهزة RTL</strong><span>قوالب عربية بدرجة 99/100 للانطلاق الفوري</span></a>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link " href="/pricing.html">الباقات والأسعار</a></li>
+        <li class="nav-item"><a class="nav-link " href="/contact.html">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline btn-sm" href="/contact.html">مكالمة 10 دقايق</a>
+        <a class="btn btn-primary btn-sm" href="/#seo-tool">افحص موقعك مجاناً</a>
+        <button id="burgerBtn" class="burger" aria-label="القائمة">☰</button>
       </div>
-      <nav class="nav-links">
-        <a href="#case-study">قصة التصدر #1</a>
-        <a href="#seo-tool">فاحص SEO المجاني</a>
-        <a href="#offers">العروض</a>
-        <a href="#book">احجز استشارة</a>
-      </nav>
-      <a class="btn btn-primary" href="#seo-tool">افحص موقعك مجاناً</a>
     </div>
-  </header>
-
-  <main>
-    <section class="hero">
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="/">الرئيسية</a>
+      <a href="/services.html">خدماتنا الكاملة</a>
+      <a href="/portfolio.html">سابقة الأعمال</a>
+      <a href="/pricing.html">الباقات والأسعار</a>
+      <a href="/business-email-pro.html">البريد الرسمي Business Email</a>
+      <a href="/google-maps-local-seo.html">توثيق وتهيئة Google Maps</a>
+      <a href="/fast-stores-landing-pages.html">المتاجر السريعة وصفحات الهبوط</a>
+      <a href="/roi-calculator.html">حاسبة خسارة الإعلانات ROI</a>
+      <a href="/contact.html">تواصل معنا وحجز استشارة</a>
+    </div>
+  </header>  <main>
+    <!-- HERO SPLIT -->
+    <section class="hero-sec">
       <div class="container">
-        <div class="badge">🔥 نتيجة حقيقية موثّقة في السوق السعودي — بدون ريال إعلانات</div>
-        <h1>
-          نبني لك موقعاً فائق السرعة<br />
-          <span class="gradient-text">يتصدّر رقم #1 في جوجل السعودية والخليج</span>
-        </h1>
-        <p class="hero-sub">
-          مواقع عصرية شيك بدون أخطاء برمجية، مبنية بهندسة SEO عميقة تجذب لك عملاء يبحثون عن خدماتك يومياً على جوجل — مع عرض إطلاق حصري:
-          <strong>الاستضافة + الدومين للسنة الأولى بـ 100 دولار فقط</strong> (بدلاً من 150–200 دولار).
-        </p>
-        <div class="hero-cta">
-          <a href="#seo-tool" class="btn btn-primary">⚡ افحص سرعة وSEO موقعك الآن مجاناً</a>
-          <a href="https://growthwebaudit-dev.github.io/portfolio.html" target="_blank" rel="noopener" class="btn btn-outline">شاهد سابقة أعمالنا</a>
-        </div>
-
-        <div class="proof-strip">
-          <div class="stat-card">
-            <div class="stat-num">#1</div>
-            <div class="stat-label">ترتيب براند سعودي في مجاله خلال 6 شهور فقط</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">0 ريال</div>
-            <div class="stat-label">مصروف إعلانات ممولة للوصول لصدارة جوجل</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">$100 فقط</div>
-            <div class="stat-label">عرض السنة الأولى للاستضافة السريعة + الدومين</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">95%+</div>
-            <div class="stat-label">أداء وسرعة نظيفة متوافقة مع الجوال ومحركات البحث</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="case-study">
-      <div class="container">
-        <div class="case-box">
+        <div class="hero-grid">
           <div>
-            <span class="case-tag">دراسة حالة حقيقية — المملكة العربية السعودية</span>
-            <h2 style="font-size:1.85rem;font-weight:900;margin-bottom:10px;">
-              كيف تصدّرت شركة <span style="color:#34d399;">Elite Designs</span> السوق السعودي في 6 شهور بدون ريال إعلانات؟
-            </h2>
-            <p style="color:#cbd5e1;">
-              شركة <strong>Elite Designs</strong> (متخصصة في الديكور الداخلي والخارجي في السعودية) كانت شركة متوسطة الحجم تنافس عمالقة في السوق يصرفون ميزانيات ضخمة شهرياً على إعلانات جوجل.
+            <div class="eyebrow">🏆 إثبات حقيقي بالسوق السعودي — المركز #1 بـ 0 ريال إعلانات</div>
+            <h1 class="hero-title">
+              نبني لشركتك موقعاً فاخراً<br />
+              <span class="grad">يتصدّر رقم #1 في جوجل الخليج</span>
+            </h1>
+            <p class="hero-lead">
+              مواقع مصممة ومبرمجة خصيصاً بدون أخطاء برمجية، تفتح في أقل من ثانية على الجوال، ومهندسة لاقتناص عملاء جوجل يومياً مجاناً — مع عرض إطلاق حصري:
+              <strong>الاستضافة السريعة + الدومين للسنة الأولى بـ $100 فقط</strong> (بدلاً من $150–$200).
             </p>
-            <ul class="case-points">
-              <li><span class="check">✓</span><span>إعادة هندسة الموقع بالكامل بكود نظيف خالي من الأخطاء البرمجية وسرعة تحميل عالية جداً على الجوال.</span></li>
-              <li><span class="check">✓</span><span>بناء هيكل Technical SEO وبيانات Schema مخصصة لكلمات البحث الشرائية في السعودية.</span></li>
-              <li><span class="check">✓</span><span><strong>النتيجة:</strong> المركز رقم #1 في السعودية في مجالهم خلال 6 شهور فقط — بـ 0 ريال إعلانات!</span></li>
-            </ul>
-            <div style="display:flex;gap:12px;flex-wrap:wrap;">
-              <a href="https://www.elitedesigns.com.sa/en" target="_blank" rel="noopener" class="btn btn-primary">تصفح موقع Elite Designs ↗</a>
-              <a href="https://growthwebaudit-dev.github.io/portfolio.html" target="_blank" rel="noopener" class="btn btn-outline">تصفح كامل سابقة الأعمال</a>
+            <div class="cta-row">
+              <a href="/#seo-tool" class="btn btn-primary">⚡ افحص موقعك مجاناً الآن</a>
+              <a href="/portfolio.html" class="btn btn-outline">شاهد سابقة أعمالنا (12+ مشروع)</a>
+            </div>
+            <div class="trust-pills">
+              <span>✓ كود نظيف خالي من الأخطاء</span>
+              <span>✓ ملكية كاملة 100% للعميل</span>
+              <span>✓ تسليم خلال 7–14 يوم</span>
             </div>
           </div>
-          <div class="case-visual">
-            <div class="rank-pill">
-              <span>Google.com.sa — Organic Rank</span>
-              <span style="color:#34d399;">المركز #1 🏆</span>
+
+          <div class="hero-visual">
+            <div class="float-badge fb-top">
+              <div class="fb-num">#1 Google.com.sa</div>
+              <div class="fb-lbl">Elite Designs • خلال 6 شهور بـ 0 ريال إعلانات</div>
             </div>
-            <div style="display:grid;gap:12px;color:#cbd5e1;font-size:0.95rem;">
-              <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:8px;">
-                <span>القطاع</span><strong>الديكور الداخلي والخارجي</strong>
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <div class="dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
+                <span class="url-chip">madar-digital • 99/100 PageSpeed</span>
               </div>
-              <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:8px;">
-                <span>حجم الشركة عند البداية</span><strong>متوسطة الحجم</strong>
-              </div>
-              <div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:8px;">
-                <span>المدة حتى التصدّر #1</span><strong style="color:#38bdf8;">6 شهور فقط</strong>
-              </div>
-              <div style="display:flex;justify-content:space-between;">
-                <span>الميزانية الإعلانية</span><strong style="color:#fbbf24;">0 ريال إعلانات</strong>
-              </div>
+              <img class="browser-img" src="/assets/work/work-interior-1.png" alt="نموذج تصميم موقع فاخر من أعمال مدار الرقمية" />
+            </div>
+            <div class="float-badge fb-bot">
+              <div class="fb-num" style="color:var(--gold-hi);">$100 فقط</div>
+              <div class="fb-lbl">عرض السنة الأولى: استضافة سريعة + دومين + SSL</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="metrics-strip">
+          <div class="metric-box"><div class="metric-val">#1</div><div class="metric-txt">تصدر فعلي في السعودية خلال 6 شهور</div></div>
+          <div class="metric-box"><div class="metric-val">0 ريال</div><div class="metric-txt">مصروف إعلانات للوصول لصدارة جوجل</div></div>
+          <div class="metric-box"><div class="metric-val">95+</div><div class="metric-txt">متوسط تقييم السرعة وتوافق الجوال</div></div>
+          <div class="metric-box"><div class="metric-val">$100</div><div class="metric-txt">عرض الاستضافة والدومين للسنة الأولى</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL PORTFOLIO SHOWCASE RIGHT ON HOMEPAGE -->
+    <section class="sec sec-alt">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">نماذج حقيقية منجزة</span>
+          <h2 class="sec-title">جودة التنفيذ التي تميّزنا عن القوالب التقليدية</h2>
+          <p class="sec-sub">عينة مباشرة من المواقع والمنصات التي نفذها فريقنا الهندسي في قطاعات الديكور، الشحن، المطاعم، والشركات في الخليج ومصر.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-interior-1.png" alt="Terramo" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">الديكور والتجهيزات</span><h3>Terramo — واجهة فاخرة وسرعة فائقة</h3><p style="color:var(--muted);font-size:.88rem;">تصميم مخصص يبرز فخامة المشاريع ويرفع طلبات المعاينة.</p></div>
+          </div>
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-logistics-1.png" alt="Soudan Shipping" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">الشحن واللوجستيات</span><h3>Soudan Shipping — بوابة شحن دولي</h3><p style="color:var(--muted);font-size:.88rem;">موقع مؤسسي سريع مع مسار طلب تسعير شحنات للشركات.</p></div>
+          </div>
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-food-1.png" alt="Sushi Tokyo" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">المطاعم والضيافة</span><h3>Sushi Tokyo — تجربة طلب عصرية</h3><p style="color:var(--muted);font-size:.88rem;">تصفح سلس وسريع على الجوال مصمم لمضاعفة الطلبات.</p></div>
+          </div>
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-corp-1.png" alt="Karnak" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">الشركات والأنظمة</span><h3>Karnak — منصة أعمال متكاملة</h3><p style="color:var(--muted);font-size:.88rem;">هيكلة برمجية نظيفة بدون أخطاء وسهلة التوسّع.</p></div>
+          </div>
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-interior-2.png" alt="Lamsat Selen" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">التصميم الداخلي</span><h3>Lamsat Selen — حضور رقمي راقٍ</h3><p style="color:var(--muted);font-size:.88rem;">تصميم بصري متناسق ومهيأ بالكامل لمحركات البحث.</p></div>
+          </div>
+          <div class="work-card">
+            <div class="work-thumb"><img src="/assets/work/work-logistics-2.png" alt="Emdad" loading="lazy" /></div>
+            <div class="work-body"><span class="chip">التوريدات</span><h3>Emdad — بوابة سلاسل الإمداد</h3><p style="color:var(--muted);font-size:.88rem;">واجهة احترافية تعكس الثقة للمؤسسات والجهات الكبرى.</p></div>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:32px;">
+          <a href="/portfolio.html" class="btn btn-primary">تصفّح معرض الأعمال الكامل حسب قطاعك ←</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 SERVICES BENTO GRID -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">حلول متكاملة</span>
+          <h2 class="sec-title">كل ما تحتاجه لتتصدّر مجالك وتضاعف عملاءك أونلاين</h2>
+          <p class="sec-sub">لا نقدم مجرد تصميم شكلي — نبني منظومة رقمية متكاملة تجلب لك عملاء حقيقيين كل يوم.</p>
+        </div>
+
+        <div class="grid-3">
+          <a href="/services.html" class="card card-featured">
+            <div class="icon-box">🌐</div>
+            <h3>تطوير المواقع وهندسة SEO #1</h3>
+            <p style="color:var(--soft);font-size:.92rem;margin:8px 0 14px;">مواقع مخصصة شيك بدون أخطاء برمجية، سريعة جداً على الجوال، ومهندسة للتصدّر في جوجل السعودية والخليج.</p>
+            <strong style="color:var(--emerald-hi);font-size:.9rem;">استكشف الخدمة ←</strong>
+          </a>
+          <a href="/business-email-pro.html" class="card">
+            <div class="icon-box">📧</div>
+            <h3>البريد الرسمي (Business Email)</h3>
+            <p style="color:var(--muted);font-size:.92rem;margin:8px 0 14px;">وداعاً لـ @gmail.com — تفعيل إيميل رسمي باسم شركتك مع حماية SPF/DKIM/DMARC لتوثيق ميتا واعتماد والبنوك خلال 24 ساعة.</p>
+            <strong style="color:var(--sky);font-size:.9rem;">التفاصيل ←</strong>
+          </a>
+          <a href="/google-maps-local-seo.html" class="card">
+            <div class="icon-box">📍</div>
+            <h3>توثيق وتهيئة Google Maps</h3>
+            <p style="color:var(--muted);font-size:.92rem;margin:8px 0 14px;">إنشاء وتوثيق وتهيئة ملف Google Business Profile بالكامل (Local SEO) لتتصدر عيادتك أو شركتك خرائط مدينتك.</p>
+            <strong style="color:var(--sky);font-size:.9rem;">التفاصيل ←</strong>
+          </a>
+          <a href="/fast-stores-landing-pages.html" class="card">
+            <div class="icon-box">🛒</div>
+            <h3>متاجر سلة / زد / EasyOrders</h3>
+            <p style="color:var(--muted);font-size:.92rem;margin:8px 0 14px;">تجهيز متاجر جاهزة خلال 72 ساعة بربط الدفع والشحن والبيكسل — أو برمجة صفحات هبوط مخصصة تضاعف مبيعات إعلاناتك.</p>
+            <strong style="color:var(--sky);font-size:.9rem;">التفاصيل ←</strong>
+          </a>
+          <a href="/website-speed-ssl-rescue.html" class="card">
+            <div class="icon-box">🔒</div>
+            <h3>إنقاذ المواقع البطيئة وSSL</h3>
+            <p style="color:var(--muted);font-size:.92rem;margin:8px 0 14px;">موقعك يظهر غير آمن (Not Secure) أو يفتح في +4 ثوانٍ؟ نصلحه وننقله لاستضافة سريعة أول سنة بـ $100 فقط.</p>
+            <strong style="color:var(--sky);font-size:.9rem;">التفاصيل ←</strong>
+          </a>
+          <a href="/gcc-agency-whitelabel.html" class="card">
+            <div class="icon-box">🤝</div>
+            <h3>شراكة الوكالات (White-Label)</h3>
+            <p style="color:var(--muted);font-size:.92rem;margin:8px 0 14px;">ذراع تقني سري لوكالات التسويق وشركات تأسيس الشركات في الخليج بأسعار جملة استثنائية وتسليم سريع.</p>
+            <strong style="color:var(--gold-hi);font-size:.9rem;">باقة الشراكة ←</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY: ELITE DESIGNS #1 SAUDI -->
+    <section class="sec sec-alt" id="case-study">
+      <div class="container">
+        <div class="case-panel">
+          <div>
+            <span class="eyebrow" style="background:rgba(245,158,11,.15);border-color:rgba(245,158,11,.45);color:#fcd34d;">دراسة حالة موثّقة — المملكة العربية السعودية</span>
+            <h2 class="sec-title" style="text-align:right;">كيف تصدّرت <span style="color:var(--emerald-hi);">Elite Designs</span> السوق السعودي في 6 شهور بـ 0 ريال إعلانات؟</h2>
+            <p style="color:var(--soft);margin:12px 0 22px;">
+              شركة <strong>Elite Designs</strong> (متخصصة في الديكور الداخلي والخارجي في السعودية) كانت شركة متوسطة الحجم تنافس عمالقة ينفقون ميزانيات شهرية ضخمة على الإعلانات. بهندسة موقع نظيف وتقنيات SEO عميقة، وصلت للمركز <strong>#1 في السعودية</strong> بدون ريال إعلانات!
+            </p>
+            <div class="cta-row" style="margin-bottom:0;">
+              <a href="https://www.elitedesigns.com.sa/en" target="_blank" rel="noopener" class="btn btn-primary">تصفّح موقع Elite Designs الآن ↗</a>
+              <a href="/roi-calculator.html" class="btn btn-outline">احسب كم توفره أنت بدون إعلانات</a>
+            </div>
+          </div>
+
+          <div class="timeline-list">
+            <div class="tl-item">
+              <div class="tl-step">01</div>
+              <div><strong>الشهر الأول — هندسة الأساس والسرعة</strong><div style="color:var(--muted);font-size:.88rem;">بناء موقع خالي من الأخطاء البرمجية بسرعة تحميل فائقة وتوافق كامل مع الجوال وSchema.org.</div></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-step">02</div>
+              <div><strong>الشهر الثالث — اقتحام الصفحة الأولى</strong><div style="color:var(--muted);font-size:.88rem;">استهداف الكلمات الشرائية للديكور الداخلي والخارجي في السعودية وبدء تدفق زيارات مجانية يومية.</div></div>
+            </div>
+            <div class="tl-item" style="border-color:rgba(16,185,129,.45);">
+              <div class="tl-step" style="background:var(--emerald);color:#031510;">#1</div>
+              <div><strong style="color:var(--emerald-hi);">الشهر السادس — المركز #1 في السعودية 🏆</strong><div style="color:var(--soft);font-size:.88rem;">تصدّر كامل على عمالقة السوق بـ <strong>0 ريال إعلانات</strong> واستقبال عملاء مؤهلين يومياً مجاناً.</div></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="seo-tool">
+    <!-- 4-STEP PROCESS -->
+    <section class="sec">
       <div class="container">
-        <h2 class="section-title">فاحص سرعة وSEO موقعك في الخليج (مجاني وفوري)</h2>
-        <p class="section-sub">أدخل رابط موقعك الآن لتحصل على قراءة فورية لسرعة الجوال وجاهزية الـ SEO + خطة مفصلة لكيفية تخطي منافسيك في جوجل.</p>
+        <div class="sec-head">
+          <span class="eyebrow">منهجية عمل واضحة</span>
+          <h2 class="sec-title">كيف نحوّل فكرتك لموقع متصدّر في 4 خطوات بسيطة؟</h2>
+        </div>
+        <div class="grid-4">
+          <div class="card"><strong style="color:var(--emerald-hi);font-size:1.4rem;">01</strong><h3 style="margin:6px 0;">تحليل وفهم نشاطك</h3><p style="color:var(--muted);font-size:.88rem;">ندرس منافسيك في مدينتك ونحدد أقوى الكلمات البحثية وهيكل الصفحات الأنسب.</p></div>
+          <div class="card"><strong style="color:var(--sky);font-size:1.4rem;">02</strong><h3 style="margin:6px 0;">تصميم واجهة مخصصة</h3><p style="color:var(--muted);font-size:.88rem;">تصميم عصري فاخر متوافق 100% مع الجوال يعكس هوية شركتك ويبني ثقة فورية.</p></div>
+          <div class="card"><strong style="color:var(--gold-hi);font-size:1.4rem;">03</strong><h3 style="margin:6px 0;">برمجة نظيفة + SEO</h3><p style="color:var(--muted);font-size:.88rem;">كود خالي من الأخطاء، سرعة تحميل تحت ثانية، وبيانات Schema.org مدمجة بالكامل.</p></div>
+          <div class="card"><strong style="color:#a78bfa;font-size:1.4rem;">04</strong><h3 style="margin:6px 0;">إطلاق + ضمان ودعم</h3><p style="color:var(--muted);font-size:.88rem;">ربط الاستضافة والدومين (عرض $100 أول سنة) وتسليم كامل الصلاحيات مع ضمان فني.</p></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="tool-card">
-          <form id="auditForm" name="seo-audit-lead" method="POST" data-netlify="true">
-            <input type="hidden" name="form-name" value="seo-audit-lead" />
+    <!-- FREE LIVE SEO AUDIT TOOL -->
+    <section class="sec sec-alt" id="seo-tool">
+      <div class="container">
+        <div class="sec-head">
+          <span class="eyebrow">أداة فحص مجانية فورية</span>
+          <h2 class="sec-title">فاحص سرعة وSEO موقعك في الخليج ومصر</h2>
+          <p class="sec-sub">أدخل رابط موقعك الآن لتحصل على قراءة حية عبر Google PageSpeed Insights + خطة مخصصة لكيفية تخطي منافسيك.</p>
+        </div>
+
+        <div class="form-panel">
+          <form id="auditForm">
             <div class="form-grid">
               <div class="field full">
                 <label for="auditUrl">رابط موقعك الإلكتروني</label>
@@ -290,213 +278,154 @@
                 <input id="auditName" name="client_name" type="text" placeholder="مثلاً: عيادة الرياض للأسنان" required />
               </div>
               <div class="field">
-                <label for="auditContact">رقم الواتساب أو البريد الإلكتروني (لإرسال التقرير المفصل)</label>
-                <input id="auditContact" name="contact" type="text" placeholder="+966 5X XXX XXXX أو email@domain.com" required />
+                <label for="auditContact">رقم الواتساب أو الإيميل (لاستلام التقرير المفصل)</label>
+                <input id="auditContact" name="contact" type="text" placeholder="+966 5X XXX XXXX" required />
               </div>
               <div class="field full">
-                <button id="auditBtn" type="submit" class="btn btn-primary" style="width:100%;">🔍 ابدأ الفحص الفوري لموقعي الآن</button>
+                <button type="submit" class="btn btn-primary" style="width:100%;">🔍 ابدأ الفحص الفوري لموقعي مجاناً</button>
               </div>
             </div>
           </form>
 
-          <div id="auditResult" class="audit-result">
-            <h3 id="auditStatusTitle" style="font-size:1.15rem;color:#34d399;margin-bottom:8px;">جاري فحص موقعك عبر محرك Google PageSpeed...</h3>
-            <div class="gauges" id="auditGauges" style="display:none;">
-              <div class="gauge">
-                <div class="gauge-val" id="scorePerf">--</div>
-                <div style="color:var(--muted);font-size:0.86rem;">سرعة الجوال (Performance)</div>
-              </div>
-              <div class="gauge">
-                <div class="gauge-val" id="scoreSeo">--</div>
-                <div style="color:var(--muted);font-size:0.86rem;">توافق جوجل (SEO)</div>
-              </div>
-              <div class="gauge">
-                <div class="gauge-val" id="scoreBest">--</div>
-                <div style="color:var(--muted);font-size:0.86rem;">جودة الكود والأمان</div>
-              </div>
+          <div id="auditResult" style="display:none;margin-top:22px;padding:22px;border-radius:16px;background:rgba(4,8,20,.9);border:1px solid rgba(52,211,153,.4);">
+            <h3 id="auditStatusTitle" style="color:var(--emerald-hi);margin-bottom:10px;">جاري الفحص...</h3>
+            <div id="auditGauges" class="grid-3" style="display:none;margin:14px 0;">
+              <div class="metric-box"><div id="scorePerf" class="metric-val">--</div><div class="metric-txt">سرعة الجوال (Performance)</div></div>
+              <div class="metric-box"><div id="scoreSeo" class="metric-val">--</div><div class="metric-txt">توافق جوجل (SEO)</div></div>
+              <div class="metric-box"><div id="scoreBest" class="metric-val">--</div><div class="metric-txt">جودة الكود والأمان</div></div>
             </div>
-            <p id="auditSummary" style="color:#cbd5e1;font-size:0.95rem;"></p>
-            <div style="margin-top:16px;">
-              <a href="#book" class="btn btn-primary">احجز مكالمة مجانية 15 دقيقة لمراجعة خطة التصدر</a>
-            </div>
+            <p id="auditSummary" style="color:var(--soft);font-size:.94rem;"></p>
+            <div style="margin-top:14px;"><a href="/contact.html" class="btn btn-primary btn-sm">احجز مكالمة مجانية 10 دقايق لشرح التقرير</a></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="offers">
-      <div class="container">
-        <h2 class="section-title">حلولنا الهندسية لموقع يبيع لك على مدار الساعة</h2>
-        <p class="section-sub">نقدم جودة برمجية وتصميمية تضاهي أكبر الوكالات العالمية بتكلفة عادلة تناسب السوق الخليجي والمصري.</p>
+    <!-- INTERACTIVE PRICING PREVIEW -->
+    <section class="sec">
+      <div class="container" style="text-align:center;">
+        <div class="sec-head" style="margin-bottom:22px;">
+          <span class="eyebrow">تسعير شفاف ومرن</span>
+          <h2 class="sec-title">اختر سوقك وشاهد الباقات التقديرية فوراً</h2>
+          <p class="sec-sub">جودة برمجية وتصميمية تضاهي أكبر الوكالات بتكلفة عادلة تناسب حجم مشروعك.</p>
+        </div>
+        <div class="curr-tabs">
+          <button class="curr-btn active" data-curr="sar">السعودية (ريال)</button>
+          <button class="curr-btn" data-curr="aed">الإمارات (درهم)</button>
+          <button class="curr-btn" data-curr="egp">مصر (جنيه)</button>
+          <button class="curr-btn" data-curr="usd">دولار ($)</button>
+        </div>
 
-        <div class="offer-grid">
+        <div class="grid-3" style="text-align:right;">
           <div class="card">
-            <span style="color:#38bdf8;font-weight:800;font-size:0.88rem;">للشركات والعيادات والمكاتب</span>
-            <h3>باقة الموقع التعريفي الاحترافي</h3>
-            <p style="color:var(--muted);font-size:0.94rem;">تصميم مخصص عصري، سريع جداً على الجوال، خالي من الأخطاء البرمجية، مع تأسيس SEO أساسي وربط واتساب وحجوزات.</p>
-            <div class="price-tag">تسعير مرن حسب حجم المشروع</div>
-            <a href="#book" class="btn btn-outline" style="margin-top:auto;">اطلب عرض سعر مخصص</a>
+            <span class="chip">للعيادات والمكاتب والشركات الناشئة</span>
+            <h3 style="margin:10px 0 6px;">باقة الانطلاق الاحترافية</h3>
+            <div data-price="p1" style="font-size:1.85rem;font-weight:900;color:#fff;margin:8px 0;">3,500 ريال</div>
+            <p style="color:var(--muted);font-size:.9rem;margin-bottom:16px;">موقع تعريفي عصري سريع، متوافق مع الجوال، SEO أساسي، وربط واتساب وحجز مباشر.</p>
+            <a href="/pricing.html" class="btn btn-outline" style="width:100%;">مقارنة كل التفاصيل</a>
           </div>
-          <div class="card featured">
-            <span style="color:#34d399;font-weight:800;font-size:0.88rem;">الأكثر طلباً في السعودية والإمارات ⭐</span>
-            <h3>باقة الموقع + هندسة التصدّر #1 في جوجل</h3>
-            <p style="color:var(--muted);font-size:0.94rem;">نفس منهجية نجاح <strong>Elite Designs</strong>: موقع فائق السرعة + Technical SEO كامل + Schema.org + خطة كلمات بحثية لاقتناص عملاء جوجل بدون إعلانات.</p>
-            <div class="price-tag">توفير ضخم مقارنة بميزانيات الإعلانات</div>
-            <a href="#book" class="btn btn-primary" style="margin-top:auto;">احجز خطة التصدّر الآن</a>
+          <div class="card card-featured">
+            <span class="chip" style="background:rgba(16,185,129,.2);color:#6ee7b7;">الأكثر طلباً في الخليج ⭐</span>
+            <h3 style="margin:10px 0 6px;">باقة الموقع + هندسة SEO #1</h3>
+            <div data-price="p2" style="font-size:1.85rem;font-weight:900;color:var(--emerald-hi);margin:8px 0;">5,200 ريال</div>
+            <p style="color:var(--soft);font-size:.9rem;margin-bottom:16px;">نفس منهجية تصدّر Elite Designs: كود نظيف + Technical SEO + Schema.org + خطة كلمات شرائية.</p>
+            <a href="/contact.html" class="btn btn-primary" style="width:100%;">احجز الباقة الآن</a>
           </div>
           <div class="card">
-            <span style="color:#fbbf24;font-weight:800;font-size:0.88rem;">لوكالات التسويق والبراندنج في الخليج</span>
-            <h3>شراكة التنفيذ التقني (White-Label)</h3>
-            <p style="color:var(--muted);font-size:0.94rem;">ننفذ مواقع ومتاجر عملائكم بأعلى جودة برمجية وSEO بأسعار جملة استثنائية تمنح وكالتكم هامش ربح كبير وتسليم سريع بدون صداع تقني.</p>
-            <div class="price-tag">أسعار جملة خاصة للوكالات</div>
-            <a href="#book" class="btn btn-outline" style="margin-top:auto;">تواصل لطلب باقة الوكالات</a>
+            <span class="chip" style="background:rgba(245,158,11,.18);color:#fcd34d;">لوكالات التسويق وتأسيس الشركات</span>
+            <h3 style="margin:10px 0 6px;">شراكة White-Label (جملة)</h3>
+            <div data-price="p3" style="font-size:1.85rem;font-weight:900;color:var(--gold-hi);margin:8px 0;">1,800 ريال / موقع</div>
+            <p style="color:var(--muted);font-size:.9rem;margin-bottom:16px;">تنفيذ تقني سري كامل تحت اسم وكالتك أو عمولة 15% فورية لمكاتب تأسيس الشركات.</p>
+            <a href="/gcc-agency-whitelabel.html" class="btn btn-outline" style="width:100%;">تفاصيل الشراكة</a>
           </div>
         </div>
 
-        <div class="hook-banner">
+        <div class="card" style="margin-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;text-align:right;border-color:rgba(245,158,11,.45);background:linear-gradient(90deg,rgba(245,158,11,.12),rgba(13,22,46,.9));">
           <div>
-            <div style="font-size:1.25rem;font-weight:900;color:#fef3c7;">🎁 عرض الإطلاق الحصري: الاستضافة السريعة + الدومين للسنة الأولى بـ 100 دولار فقط!</div>
-            <div style="color:#e2e8f0;font-size:0.95rem;">بدلاً من 150–200 دولار سنوياً — يشمل شهادة الأمان SSL، إيميلات رسمية باسم شركتك، وسرعة استجابة عالية.</div>
+            <strong style="font-size:1.15rem;color:var(--gold-hi);">🎁 عرض الإطلاق: الاستضافة السريعة + الدومين + SSL — <span data-price="hook">375 ريال ($100) فقط أول سنة</span></strong>
+            <div style="color:var(--soft);font-size:.9rem;">بدلاً من $150–$200 سنوياً — يشمل الإيميلات الرسمية باسم شركتك وسرعة استجابة فائقة.</div>
           </div>
-          <a href="#book" class="btn btn-primary">احجز العرض الآن</a>
+          <a href="/contact.html" class="btn btn-gold">استفد من العرض</a>
         </div>
       </div>
     </section>
 
-    <section id="book">
+    <!-- FAQ ACCORDION -->
+    <section class="sec sec-alt">
       <div class="container">
-        <div class="tool-card" style="border-color:rgba(16,185,129,0.4);">
-          <h2 class="section-title" style="margin-bottom:6px;">احجز مكالمة سريعة (15 دقيقة) أو اطلب تصور مجاني لموقعك</h2>
-          <p class="section-sub" style="margin-bottom:22px;">سجل بياناتك وسيتواصل معك فريقنا الهندسي فوراً بخطة واضحة وعرض سعر شفاف يناسب نشاطك.</p>
-
-          <form id="consultForm" name="consultation-lead" method="POST" data-netlify="true">
-            <input type="hidden" name="form-name" value="consultation-lead" />
-            <div class="form-grid">
-              <div class="field">
-                <label>الاسم الكامل</label>
-                <input name="full_name" type="text" required placeholder="أ. محمد العتيبي" />
-              </div>
-              <div class="field">
-                <label>اسم الشركة / العيادة</label>
-                <input name="company" type="text" required placeholder="اسم النشاط التجاري" />
-              </div>
-              <div class="field">
-                <label>الدولة</label>
-                <select name="country">
-                  <option value="السعودية">المملكة العربية السعودية</option>
-                  <option value="الإمارات">الإمارات العربية المتحدة</option>
-                  <option value="الكويت / قطر / الخليج">الكويت / قطر / البحرين / عُمان</option>
-                  <option value="مصر">مصر</option>
-                  <option value="أخرى">أخرى</option>
-                </select>
-              </div>
-              <div class="field">
-                <label>رقم الواتساب أو الإيميل</label>
-                <input name="phone_or_email" type="text" required placeholder="+966 5X XXX XXXX" />
-              </div>
-              <div class="field full">
-                <label>ما الذي تحتاجه تحديداً؟</label>
-                <select name="service">
-                  <option value="تصميم موقع جديد + SEO + عرض الهوست $100">تصميم موقع جديد + SEO + عرض الاستضافة والدومين $100</option>
-                  <option value="تطوير موقع حالي ورفع ترتيبه في جوجل">تطوير موقع حالي ورفع ترتيبه في جوجل (SEO)</option>
-                  <option value="شراكة White-Label لوكالة تسويق">شراكة White-Label لوكالة تسويق</option>
-                  <option value="إنقاذ موقع بطيء أو به مشاكل تقنية">إنقاذ موقع بطيء أو به مشاكل تقنية / SSL</option>
-                </select>
-              </div>
-              <div class="field full">
-                <label>رابط موقعك الحالي أو ملاحظات إضافية (اختياري)</label>
-                <textarea name="notes" rows="3" placeholder="اكتب رابط موقعك أو أنسب وقت للتواصل..."></textarea>
-              </div>
-              <div class="field full">
-                <button type="submit" class="btn btn-primary" style="width:100%;">✅ إرسال الطلب وتأكيد الاستشارة المجانية</button>
-              </div>
-            </div>
-          </form>
-          <div id="consultToast" class="toast">تم استلام طلبك بنجاح! سيتواصل معك فريقنا الهندسي خلال وقت قصير بجميع التفاصيل.</div>
+        <div class="sec-head">
+          <span class="eyebrow">أسئلة شائعة</span>
+          <h2 class="sec-title">إجابات واضحة قبل ما تبدأ معنا</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q">هل الدومين والموقع يكونان بملكية شركتي بالكامل؟<span class="faq-plus">+</span></button>
+            <div class="faq-a">نعم 100% — نسجّل الدومين ونسلمك كامل الصلاحيات والملفات باسم شركتك بدون أي قيود أو احتكار مستقبلي.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">كم تستغرق مدة تنفيذ الموقع الإلكتروني وتسليمه؟<span class="faq-plus">+</span></button>
+            <div class="faq-a">المواقع التعريفية الاحترافية وصفحات الهبوط تُسلّم خلال 7 إلى 12 يوم عمل، بينما المتاجر والمنصات المخصصة خلال 14 إلى 21 يوم عمل، ونعرض عليك أول نسخة معاينة حية خلال 72 ساعة من البدء.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">ما الفرق بين مواقعكم ومواقع القوالب الرخيصة الجاهزة؟<span class="faq-plus">+</span></button>
+            <div class="faq-a">القوالب الرخيصة تكون ثقيلة جداً (+5 ثوانٍ فتح)، مليئة بالثغرات والأخطاء البرمجية، ولا يتصدر بها جوجل أبداً. مواقعنا مبنية بكود نظيف خالي من الأخطاء وهندسة Technical SEO حقيقية — وهو ما أوصل Elite Designs للمركز #1 في السعودية بدون ريال إعلانات.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">هل تقدمون خدمة تحسين خرائط جوجل (Google Maps) والبريد الرسمي منفصلة؟<span class="faq-plus">+</span></button>
+            <div class="faq-a">نعم! يمكنك طلب تفعيل البريد الرسمي (Business Email) خلال 24 ساعة، أو توثيق وتهيئة خرائط جوجل، أو تجهيز متجر سلة/زد/EasyOrders بشكل مستقل تماماً أو ضمن باقة الموقع الكاملة.</div>
+          </div>
         </div>
       </div>
     </section>
-  </main>
-
-  <footer>
+  </main>  <footer class="site-footer">
     <div class="container">
-      <p>فريق هندسة المواقع وتصدّر محركات البحث (مدار الرقمية | Madar Digital) — حلول رقمية عالية الجودة للسوق السعودي والخليجي والمصري</p>
-      <p style="margin-top:6px;">للتواصل المباشر: <a href="mailto:growth.webaudit@gmail.com" style="color:#38bdf8;">growth.webaudit@gmail.com</a> | <a href="https://growthwebaudit-dev.github.io/portfolio.html" target="_blank" rel="noopener" style="color:#34d399;">سابقة الأعمال</a></p>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom:12px;">
+            <span class="brand-mark">م</span>
+            <span>مدار الرقمية<small class="brand-sub">MADAR DIGITAL • WEB &amp; SEO</small></span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem;max-width:320px;">
+            فريق هندسة مواقع إلكترونية وتصدّر محركات البحث (Technical SEO) نخدم الشركات والعيادات والوكالات في السعودية والإمارات والكويت وقطر ومصر بكود نظيف وسرعة خارقة.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>خدماتنا الأساسية</h4>
+          <ul>
+            <li><a href="/services.html">تطوير المواقع وهندسة SEO #1</a></li>
+            <li><a href="/business-email-pro.html">البريد الرسمي Business Email</a></li>
+            <li><a href="/google-maps-local-seo.html">توثيق وتهيئة خرائط جوجل</a></li>
+            <li><a href="/fast-stores-landing-pages.html">متاجر سلة وزد وEasyOrders</a></li>
+            <li><a href="/gcc-agency-whitelabel.html">شراكة الوكالات (White-Label)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>قطاعات متخصصة</h4>
+          <ul>
+            <li><a href="/saudi-dental-clinic-website.html">مواقع العيادات ومراكز الأسنان</a></li>
+            <li><a href="/saudi-interior-design-website.html">مواقع الديكور والتصميم الداخلي</a></li>
+            <li><a href="/saudi-contracting-website.html">مواقع شركات المقاولات</a></li>
+            <li><a href="/saudi-law-firm-website.html">مواقع مكاتب المحاماة</a></li>
+            <li><a href="/saudi-real-estate-website.html">مواقع التطوير العقاري</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>أدوات مجانية وتواصل</h4>
+          <ul>
+            <li><a href="/#seo-tool">فاحص سرعة وSEO موقعك</a></li>
+            <li><a href="/roi-calculator.html">حاسبة خسارة الإعلانات ROI</a></li>
+            <li><a href="/riyadh-seo-benchmark-2026.html">تقرير قياس السعودية 2026</a></li>
+            <li><a href="/paid-seo-audit.html">التدقيق التقني العميق ($149)</a></li>
+            <li><a href="/contact.html">احجز مكالمة مجانية 10 دقايق</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 مدار الرقمية (Madar Digital). جميع الحقوق محفوظة.</span>
+        <span>البريد المباشر: <a href="mailto:growth.webaudit@gmail.com" style="color:var(--sky);font-weight:700;">growth.webaudit@gmail.com</a></span>
+      </div>
     </div>
   </footer>
-
-  <script>
-    function colorFor(score) {
-      if (score >= 85) return '#34d399';
-      if (score >= 55) return '#fbbf24';
-      return '#fb7185';
-    }
-
-    document.getElementById('auditForm').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const form = e.target;
-      const urlVal = document.getElementById('auditUrl').value.trim();
-      const resBox = document.getElementById('auditResult');
-      const titleEl = document.getElementById('auditStatusTitle');
-      const gaugesEl = document.getElementById('auditGauges');
-      const sumEl = document.getElementById('auditSummary');
-      resBox.style.display = 'block';
-      gaugesEl.style.display = 'none';
-      titleEl.textContent = 'جاري تحليل الموقع مباشرة عبر Google PageSpeed Insights...';
-      sumEl.textContent = 'لحظات قليلة ونستخرج لك سرعة الجوال وتقييم الـ SEO...';
-
-      // Submit lead silently to Netlify Forms
-      try {
-        const fd = new FormData(form);
-        fetch('https://formsubmit.co/ajax/growth.webaudit@gmail.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(fd).toString()
-        });
-      } catch(_) {}
-
-      try {
-        const api = 'https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=' + encodeURIComponent(urlVal) + '&strategy=mobile&category=performance&category=seo&category=best-practices';
-        const r = await fetch(api);
-        const data = await r.json();
-        if (data && data.lighthouseResult && data.lighthouseResult.categories) {
-          const c = data.lighthouseResult.categories;
-          const p = Math.round((c.performance?.score || 0) * 100);
-          const s = Math.round((c.seo?.score || 0) * 100);
-          const b = Math.round((c['best-practices']?.score || 0) * 100);
-          document.getElementById('scorePerf').textContent = p + '/100';
-          document.getElementById('scorePerf').style.color = colorFor(p);
-          document.getElementById('scoreSeo').textContent = s + '/100';
-          document.getElementById('scoreSeo').style.color = colorFor(s);
-          document.getElementById('scoreBest').textContent = b + '/100';
-          document.getElementById('scoreBest').style.color = colorFor(b);
-          gaugesEl.style.display = 'grid';
-          titleEl.textContent = 'تم استخراج نتيجة الفحص المبدئي لموقعك!';
-          sumEl.textContent = p < 75
-            ? 'يوجد بطء واضح على الجوال يؤثر مباشرة على ترتيبك في جوجل ويزيد تكلفة الإعلانات. تم استلام بياناتك وسنرسل لك خطة الإصلاح والتصدّر المفصلة قريباً.'
-            : 'أداء موقعك الأساسي جيد، ويمكننا مضاعفة زياراتك المجانية عبر هندسة SEO متقدمة وبناء صفحات تستهدف الكلمات الشرائية الأولى في الخليج. تم استلام بياناتك وسنتواصل معك بالتقرير المفصل.';
-        } else {
-          throw new Error('fallback');
-        }
-      } catch (err) {
-        titleEl.textContent = 'تم استلام رابط موقعك بنجاح للفحص الهندسي العميق!';
-        sumEl.textContent = 'بسبب إعدادات حماية السيرفر، سيقوم فريقنا الهندسي بإجراء الفحص اليدوي الكامل (السرعة + الكود + الكلمات المفتاحية + مقارنة المنافسين) وإرسال التقرير لك على وسيلة التواصل المسجلة خلال ساعات.';
-      }
-    });
-
-    document.getElementById('consultForm').addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const fd = new FormData(e.target);
-      try {
-        await fetch('https://formsubmit.co/ajax/growth.webaudit@gmail.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: new URLSearchParams(fd).toString()
-        });
-      } catch(_) {}
-      document.getElementById('consultToast').style.display = 'block';
-      e.target.reset();
-    });
-  </script>
+  <script src="/assets/js/madar.js"></script>
 </body>
 </html>
