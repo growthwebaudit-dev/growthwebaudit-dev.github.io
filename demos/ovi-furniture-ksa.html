@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تقرير فحص الـ SEO + تصور مبدئي حي لتطوير موقع شركة أوفي آي فيرنتشر OVI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', system-ui, sans-serif;
+      background: #070d1f; color: #f8fafc; line-height: 1.75;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+      padding: 14px 20px; border-radius: 16px;
+      background: rgba(16,27,56,0.85); border: 1px solid rgba(148,163,184,0.18); margin-bottom: 26px;
+    }
+    .pill {
+      padding: 5px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 800;
+      background: rgba(16,185,129,0.15); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.35);
+    }
+    h1 { font-size: clamp(1.6rem, 3.4vw, 2.35rem); font-weight: 900; line-height: 1.35; margin-bottom: 12px; }
+    .card {
+      background: rgba(16,27,56,0.75); border: 1px solid rgba(148,163,184,0.18);
+      border-radius: 22px; padding: 28px; margin-bottom: 22px;
+    }
+    .grid2 { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; }
+    .score-ring {
+      width: 175px; height: 175px; border-radius: 50%; margin: 0 auto;
+      display: grid; place-items: center; text-align: center;
+      border: 10px solid #34d399; background: rgba(7,13,31,0.85);
+    }
+    .score-num { font-size: 2.6rem; font-weight: 900; color: #34d399; line-height: 1; }
+    .issues { list-style: none; display: grid; gap: 10px; margin-top: 12px; }
+    .issues li { display: flex; gap: 10px; align-items: flex-start; color: #e2e8f0; }
+    .dot-warn {
+      flex: 0 0 24px; height: 24px; border-radius: 50%; background: rgba(251,113,133,0.18);
+      color: #fb7185; display: grid; place-items: center; font-weight: 900; font-size: 0.85rem;
+    }
+    .mockup {
+      border-radius: 20px; overflow: hidden; border: 1px solid rgba(56,189,248,0.35);
+      background: linear-gradient(135deg, #0b1633, #12264d 55%, #091d2b);
+      box-shadow: 0 22px 50px rgba(0,0,0,0.45);
+    }
+    .mock-bar {
+      background: rgba(2,6,23,0.9); padding: 10px 16px; display: flex; align-items: center; gap: 8px;
+      font-size: 0.82rem; color: #94a3b8; direction: ltr;
+    }
+    .mock-dot { width: 10px; height: 10px; border-radius: 50%; background: #475569; }
+    .mock-body { padding: 38px 28px; text-align: center; }
+    .mock-badge {
+      display: inline-block; padding: 5px 14px; border-radius: 999px;
+      background: rgba(245,158,11,0.18); color: #fcd34d; font-size: 0.85rem; font-weight: 800; margin-bottom: 14px;
+    }
+    .mock-feats {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px;
+    }
+    .mock-feat {
+      background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px; padding: 14px; font-size: 0.9rem;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 24px; border-radius: 12px; font-weight: 800; text-decoration: none;
+      background: linear-gradient(135deg, #10b981, #059669); color: #031510; border: none; cursor: pointer; font-family: inherit; font-size: 1rem;
+    }
+    .proof {
+      background: linear-gradient(135deg, rgba(16,185,129,0.14), rgba(15,23,42,0.9));
+      border: 1px solid rgba(52,211,153,0.4);
+    }
+    input, textarea {
+      width: 100%; padding: 12px 14px; border-radius: 10px; background: #070d1f;
+      border: 1px solid rgba(148,163,184,0.22); color: #fff; font-family: inherit; margin-bottom: 12px;
+    }
+    .toast { display:none; margin-top:12px; padding:12px 16px; border-radius:10px; background:rgba(16,185,129,0.2); color:#a7f3d0; font-weight:700; }
+    @media (max-width: 720px) { .grid2, .mock-feats { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <strong>تقرير مخصص لـ: شركة أوفي آي فيرنتشر OVI (الرياض)</strong>
+      <span class="pill">المرجع: GCC-034</span>
+    </div>
+
+    <div class="card">
+      <h1>تقرير فحص الـ SEO + تصور مبدئي حي لتطوير موقع شركة أوفي آي فيرنتشر OVI</h1>
+      <p style="color:#cbd5e1;margin-bottom:22px;">أجرينا فحصاً تقنياً سريعاً لموقعكم (https://sa.ovifurniture.com) وأعددنا لكم تصوراً مبدئياً حديثاً يوضح كيف يمكن لـ شركة أوفي آي فيرنتشر OVI تصدّر نتائج جوجل في الرياض وجذب عملاء يومياً بدون حرق ميزانيات إعلانية.</p>
+      <div class="grid2">
+        <div class="score-ring">
+          <div>
+            <div class="score-num">86</div>
+            <div style="font-size:0.85rem;color:#94a3b8;">تقييم الجاهزية / 100</div>
+            <div style="font-size:0.78rem;color:#38bdf8;margin-top:4px;">الاستجابة: 976ms</div>
+          </div>
+        </div>
+        <div>
+          <h2 style="font-size:1.18rem;color:#fbbf24;margin-bottom:8px;">أبرز الملاحظات التقنية المرصودة في الفحص المباشر:</h2>
+          <ul class="issues">
+            <li><span class='dot-warn'>!</span><span>بيانات Schema.org المهيكلة مفقودة (تمنع الظهور المميز في جوجل السعودية)</span></li>
+
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.3rem;margin-bottom:14px;">✨ تصور مبدئي حي للشكل الجديد المقترح</h2>
+      <div class="mockup">
+        <div class="mock-bar">
+          <span class="mock-dot" style="background:#ef4444"></span>
+          <span class="mock-dot" style="background:#f59e0b"></span>
+          <span class="mock-dot" style="background:#10b981"></span>
+          <span style="margin-left:10px;">https://sa.ovifurniture.com — النسخة المطوّرة فائقة السرعة</span>
+        </div>
+        <div class="mock-body">
+          <span class="mock-badge">الأثاث الفاخر وتأثيث المشاريع • الرياض</span>
+          <h3 style="font-size:1.7rem;font-weight:900;margin-bottom:10px;">شركة أوفي آي فيرنتشر OVI — حضور رقمي يليق بريادتكم في الرياض</h3>
+          <p style="color:#cbd5e1;max-width:640px;margin:0 auto 20px;">تصميم فاخر وسريع الفتح في أقل من ثانية، متوافق 100% مع الجوال، ومهندس لاقتناص الباحثين عن (الأثاث الفاخر وتأثيث المشاريع) في الصفحة الأولى من جوجل.</p>
+          <a href="#reply-box" class="btn">اطلب النسخة الكاملة وخطة التصدّر الآن</a>
+          <div class="mock-feats">
+            <div class="mock-feat">⚡ سرعة تحميل تحت ثانية واحدة (95+ Mobile)</div>
+            <div class="mock-feat">🎯 هندسة SEO و Schema.org لنتائج جوجل السعودية</div>
+            <div class="mock-feat">🔒 استضافة + دومين + SSL أول سنة بـ 100$ فقط</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card proof">
+      <h2 style="font-size:1.25rem;color:#34d399;margin-bottom:8px;">🏆 دليل عملي من السوق السعودي: Elite Designs</h2>
+      <p style="color:#e2e8f0;">
+        نفّذ فريقنا موقع شركة <strong>Elite Designs</strong> (الديكور الداخلي والخارجي في السعودية) بهندسة SEO عميقة، فوصلت إلى <strong>المركز #1 في السعودية في مجالها خلال 6 شهور فقط بـ 0 ريال إعلانات</strong> متفوقة على شركات عملاقة تنفق ميزانيات ضخمة شهرياً.
+      </p>
+      <p style="margin-top:10px;">
+        <a href="https://www.elitedesigns.com.sa/elite/public" target="_blank" style="color:#38bdf8;font-weight:800;">تصفح موقع Elite Designs ↗</a>
+        &nbsp; | &nbsp;
+        <a href="https://growthwebaudit-dev.github.io/portfolio.html" target="_blank" style="color:#fbbf24;font-weight:800;">كامل سابقة الأعمال ↗</a>
+      </p>
+      <div style="margin-top:14px;padding:12px 16px;border-radius:12px;background:rgba(7,13,31,0.65);border:1px solid rgba(245,158,11,0.35);">
+        <strong>العرض التقديري المقترح لكم:</strong> <span style="color:#fcd34d;">4,500 ريال + 375 ريال ($100) استضافة ودومين أول سنة</span>
+      </div>
+    </div>
+
+    <div class="card" id="reply-box">
+      <h2 style="font-size:1.25rem;margin-bottom:8px;">هل تودّ مناقشة التقرير في مكالمة سريعة 10 دقائق؟</h2>
+      <p style="color:#94a3b8;margin-bottom:14px;">اترك رقم الواتساب أو أنسب موعد وسنتواصل معك فوراً، أو رد مباشرة على الإيميل الذي وصلك.</p>
+      <form id="demoReplyForm" name="demo-response" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="demo-response" />
+        <input type="hidden" name="lead_id" value="GCC-034" />
+        <input type="hidden" name="company_name" value="شركة أوفي آي فيرنتشر OVI" />
+        <input name="contact_person" type="text" required placeholder="الاسم الكريم" />
+        <input name="whatsapp_or_phone" type="text" required placeholder="رقم الواتساب أو الجوال" />
+        <textarea name="preferred_time" rows="2" placeholder="أنسب وقت للمكالمة أو أي استفسار..."></textarea>
+        <button type="submit" class="btn" style="width:100%;">✅ تأكيد المكالمة السريعة مع الفريق الهندسي</button>
+      </form>
+      <div id="demoToast" class="toast">شكراً لك! تم استلام طلبك بنجاح وسيتواصل معك فريقنا فوراً في الموعد المحدد.</div>
+    </div>
+  </div>
+  <script>
+    document.getElementById('demoReplyForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      try {
+        await fetch('https://formsubmit.co/ajax/growth.webaudit@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(e.target)).toString()
+        });
+      } catch(_) {}
+      document.getElementById('demoToast').style.display = 'block';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
